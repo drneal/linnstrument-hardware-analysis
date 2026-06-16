@@ -1,1 +1,1 @@
-IN-depth analysis of the Roger Lynn Design Linnstrument MPE controller. Step by step walkthrough of the code base with notes that I've created to aid my understanding of the hardware/software/firmware dance.
+In-depth analysis of the Roger Lynn Design Linnstrument MPE controller. Step by step walkthrough of the code base with notes that I've created to aid my understanding of the hardware/software/firmware dance.
